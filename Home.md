@@ -9,9 +9,6 @@ Welcome to the WorkoutRandomizer_App Wiki! This Java-only app generates randomiz
 - Save workouts as text files
 - Java Swing GUI
 
-## Screenshot
-![Workout Randomizer Screenshot](workoutrandomizerscreenshot.png)
-
 ## Quick Links
 - [Installation](Installation)
 - [Usage](Usage)
